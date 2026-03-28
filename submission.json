@@ -1,0 +1,6 @@
+{
+  "prompt": "A highly detailed physical scene showing an extremely complex, jagged metal key being inserted perfectly into one specific lock, while many other similar locks nearby remain unopened because the key does not fit them, realistic environment, workshop setting, natural lighting, no text, no labels, no diagrams, cinematic composition, symbolic of overfitting, high resolution",
+  "model": "DALL·E (via ChatGPT)",
+  "concept": "Overfitting",
+  "metaphor": "A complex key fits only one lock but fails on others, representing a model that memorizes training data but cannot generalize."
+}
